@@ -1,0 +1,5 @@
+{
+  "name": "PromptMatch",
+  "description": "A high-efficiency tool for AI Product Managers to compare output variations from different System Prompts using the Gemini 2.5 Flash model.",
+  "requestFramePermissions": []
+}
